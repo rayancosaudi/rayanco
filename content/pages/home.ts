@@ -8,7 +8,7 @@ const en = {
   meta: {
     title: "Scrap Buyer in Jubail, Saudi Arabia | Rayanco",
     description:
-      "Rayanco is the largest scrap buyer in Jubail, Saudi Arabia, buying and selling scrap since 1995: ferrous and non-ferrous metals, surplus materials and used equipment.",
+      "Rayanco is the largest scrap buyer in Jubail, Saudi Arabia, buying and selling scrap since 1995: ferrous and non-ferrous metals, surplus and used equipment.",
   },
   hero: {
     h1Lead: "Scrap Buyer in ",
@@ -93,7 +93,7 @@ const ar: HomeCopy = {
   meta: {
     title: "مشتري الخردة في الجبيل، المملكة العربية السعودية | Rayanco",
     description:
-      "ريانكو أكبر مشترٍ للخردة في الجبيل بالمملكة العربية السعودية، نشتري ونبيع الخردة منذ عام 1995: المعادن الحديدية وغير الحديدية والمواد الفائضة والمعدات المستعملة.",
+      "ريانكو أكبر مشترٍ للخردة في الجبيل بالمملكة العربية السعودية، نشتري ونبيع الخردة منذ 1995: المعادن الحديدية وغير الحديدية والمواد الفائضة والمعدات المستعملة.",
   },
   hero: {
     h1Lead: "مشتري الخردة في ",

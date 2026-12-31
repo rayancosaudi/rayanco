@@ -128,7 +128,7 @@ export async function ListingPage({ locale, category, slug }: { locale: Locale; 
 
       <PageHero
         locale={locale}
-        title={title}
+        title={locale === "ar" ? `${title} مستعمل` : `Used ${title}`}
         eyebrow={catName}
         preloadImage={false}
         crumbs={[

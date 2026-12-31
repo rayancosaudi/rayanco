@@ -3,9 +3,9 @@ import type { Locale } from "@/lib/i18n";
 /** About page copy. TODO(owner): native Arabic review of the `ar` copy before launch. */
 const en = {
   meta: {
-    title: "About Us – Scrap Metal Trading & Recycling Since 1995",
+    title: "About Us – Scrap Metal Recycling Since 1995",
     description:
-      "Rayanco is one of Saudi Arabia's most reputed scrap traders, processing around 500,000 metric tons of scrap a year, with branches in Jubail, Riyadh, Dammam, Abqaiq and Jeddah.",
+      "Rayanco is one of Saudi Arabia's most reputed scrap traders, processing about 500,000 tons a year, with branches in Jubail, Riyadh, Dammam, Abqaiq and Jeddah.",
   },
   hero: {
     title: "About Rayanco",

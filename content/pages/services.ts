@@ -10,7 +10,7 @@ const sinceAr = "منذ 1995 · ISO 9001 و14001 · عضو في ISRI";
 
 const demolitionEn = {
   meta: {
-    title: "Plant Dismantling & Demolition Scrap Services in Saudi Arabia",
+    title: "Plant Dismantling & Demolition in Saudi Arabia",
     description:
       "Rayanco dismantles and scraps non-functional plants and structures across Saudi Arabia, then buys and recycles the recovered steel and non-ferrous metal.",
   },
@@ -96,7 +96,7 @@ const demolitionEn = {
 
 const demolitionAr: typeof demolitionEn = {
   meta: {
-    title: "خدمات تفكيك المصانع والهدم وشراء الخردة في السعودية",
+    title: "تفكيك المصانع والهدم وشراء الخردة في السعودية",
     description:
       "تفكك ريانكو المصانع والمنشآت المتوقفة عن العمل في جميع أنحاء المملكة العربية السعودية، ثم تشتري الصلب والمعادن غير الحديدية المستردة وتعيد تدويرها.",
   },
@@ -175,7 +175,7 @@ const sellEn = {
   meta: {
     title: "Sell Your Used Equipment & Scrap in Saudi Arabia",
     description:
-      "Sell used heavy equipment, surplus materials or scrap metal to Rayanco in Saudi Arabia. Free site visit, fast offer and collection from Jubail, Dammam and across the Kingdom.",
+      "Sell used heavy equipment, surplus materials or scrap metal to Rayanco. Free site visit, fast offer and collection from Jubail, Dammam and across Saudi Arabia.",
   },
   hero: {
     title: "Sell Your Used Equipment & Scrap",
@@ -208,7 +208,7 @@ const sellAr: typeof sellEn = {
   meta: {
     title: "بِع معداتك المستعملة والخردة في السعودية",
     description:
-      "بِع المعدات الثقيلة المستعملة أو المواد الفائضة أو خردة المعادن لريانكو في المملكة العربية السعودية. زيارة مجانية للموقع وعرض سريع واستلام من الجبيل والدمام وجميع أنحاء المملكة.",
+      "بِع المعدات المستعملة أو المواد الفائضة أو خردة المعادن لريانكو. زيارة مجانية للموقع وعرض سريع واستلام من الجبيل والدمام وجميع أنحاء المملكة.",
   },
   hero: {
     title: "بِع معداتك المستعملة والخردة",
@@ -301,7 +301,7 @@ const contactAr: typeof contactEn = {
   meta: {
     title: "اتصل بنا – مشتري الخردة في الدمام والجبيل",
     description:
-      "تواصل مع ريانكو في الدمام بالمملكة العربية السعودية: اتصل على ‎+966 50 974 7741 أو راسلنا عبر واتساب أو على sales@rayanco.com لبيع الخردة أو شراء المعادن والمعدات المستعملة.",
+      "تواصل مع ريانكو في الدمام: اتصل على ‎+966 50 974 7741 أو راسلنا عبر واتساب أو على sales@rayanco.com لبيع الخردة أو شراء المعادن والمعدات المستعملة.",
   },
   hero: {
     title: "اتصل بنا",
