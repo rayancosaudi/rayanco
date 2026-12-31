@@ -9,7 +9,8 @@ import { CATALOG_IMAGE_SIZE, equipmentTypes, localizeItems } from "@/content/cat
 import { marketplaceCopy } from "@/content/pages/marketplace";
 import { localePath, pick, type Locale } from "@/lib/i18n";
 import { categoryName, categoryPath } from "@/lib/listings/format";
-import { getCategories, getCategoryBySlug } from "@/lib/listings/queries";
+import { getCategories, getCategoryBySlug, getPublicListingPaths } from "@/lib/listings/queries";
+import { isIndexable } from "@/lib/env";
 import { pageMetadata } from "@/lib/seo";
 import type { Category } from "@/lib/supabase/models";
 
@@ -39,7 +40,8 @@ export async function categoryMetadata(locale: Locale, slug: string): Promise<Me
   const c = await getCategoryBySlug(slug);
   if (!c) return {};
   const copy = categoryCopy(locale, c);
-  return pageMetadata({
+  const hasListings = (await getPublicListingPaths()).some((p) => p.category === c.slug);
+  const metadata = pageMetadata({
     locale,
     title: copy.title,
     description: copy.description,
@@ -48,6 +50,8 @@ export async function categoryMetadata(locale: Locale, slug: string): Promise<Me
       ? { url: copy.image, width: CATALOG_IMAGE_SIZE, height: CATALOG_IMAGE_SIZE, alt: copy.name }
       : undefined,
   });
+  // A category with nothing listed (available, reserved or sold) is too thin to index.
+  return hasListings ? metadata : { ...metadata, robots: { index: false, follow: isIndexable } };
 }
 
 export async function CategoryPage({

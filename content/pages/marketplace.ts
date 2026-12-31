@@ -9,7 +9,7 @@ const en = {
     meta: {
       title: "Used Heavy Equipment for Sale in Saudi Arabia",
       description:
-        "Used cranes, generators, excavators, wheel loaders, compressors and more for sale from Rayanco in Dammam and Jubail, Saudi Arabia. Contact us on WhatsApp or phone.",
+        "Used cranes, generators, excavators, wheel loaders, compressors and more from Rayanco in Dammam and Jubail, Saudi Arabia. Enquire on WhatsApp or phone.",
     },
     title: "Used Equipment for Sale",
     accent: "for Sale",
@@ -23,7 +23,11 @@ const en = {
     },
   },
   category: {
-    metaTitle: (name: string) => `Used ${name} for Sale in Saudi Arabia`,
+    // Long category names use "KSA" so the title (plus "| Rayanco") stays within 60 characters.
+    metaTitle: (name: string) => {
+      const title = `Used ${name} for Sale in Saudi Arabia`;
+      return title.length <= 50 ? title : `Used ${name} for Sale in KSA`;
+    },
     metaDescription: (name: string) =>
       `Used ${name.toLowerCase()} for sale from Rayanco in Dammam and Jubail, Saudi Arabia. Inspected machines, honest condition reports. Enquire on WhatsApp or phone.`,
     title: (name: string) => `Used ${name} for Sale`,

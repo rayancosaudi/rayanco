@@ -31,7 +31,7 @@ function localized(path: string, rest: Omit<Entry, "url" | "alternates">): Metad
   }));
 }
 
-/** Category pages and every public listing (available, reserved and sold all stay live). */
+/** Non-empty category pages and every public listing (available, reserved and sold all stay live). */
 async function dynamicEntries(): Promise<MetadataRoute.Sitemap> {
   const [categories, listings] = await Promise.all([getCategories(), getPublicListingPaths()]);
 
@@ -42,10 +42,12 @@ async function dynamicEntries(): Promise<MetadataRoute.Sitemap> {
     if (!prev || l.updated_at > prev) latestByCategory.set(l.category, l.updated_at);
   }
 
+  // Empty categories are noindex (CategoryPage), so they are left out here too.
   const categoryEntries = categories.flatMap((c) => {
     const last = latestByCategory.get(c.slug);
+    if (!last) return [];
     return localized(categoryPath(c.slug), {
-      ...(last ? { lastModified: new Date(last) } : {}),
+      lastModified: new Date(last),
       changeFrequency: "weekly",
       priority: 0.7,
     });

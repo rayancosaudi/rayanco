@@ -28,7 +28,15 @@ const nextConfig: NextConfig = {
   },
   // Old static-site URLs (CLAUDE.md §4). permanent → 308, which Google treats like a 301.
   async redirects() {
-    return legacyRedirects.map((r) => ({ ...r, permanent: true }));
+    // Bare domain → www. Old URLs go straight to their final www URL so there is no second hop.
+    // Only takes effect once the host no longer redirects rayanco.com itself.
+    const apex = [{ type: "host" as const, value: "rayanco.com" }];
+    const www = "https://www.rayanco.com";
+    return [
+      ...legacyRedirects.map((r) => ({ source: r.source, destination: `${www}${r.destination}`, has: apex, permanent: true })),
+      { source: "/:path*", destination: `${www}/:path*`, has: apex, permanent: true },
+      ...legacyRedirects.map((r) => ({ ...r, permanent: true })),
+    ];
   },
   async headers() {
     const noindex = [{ key: "X-Robots-Tag", value: "noindex, nofollow" }];

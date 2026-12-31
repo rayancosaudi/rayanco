@@ -29,12 +29,12 @@ const sharedAr: typeof sharedEn = {
 
 const productsEn = {
   meta: {
-    title: "Scrap Metal Products & Surplus Materials in Saudi Arabia",
+    title: "Scrap Metal Products in Saudi Arabia",
     description:
-      "Rayanco's product line: aluminium, copper, brass, nickel and ferrous scrap, pipes, beams, plates, rebars, cables, generators, containers and porta cabins in Jubail and Dammam.",
+      "Rayanco's product line: aluminium, copper, brass, nickel and ferrous scrap, pipes, beams, plates, cables, generators and containers in Jubail and Dammam.",
   },
   hero: {
-    title: "Products",
+    title: "Scrap Metal Products",
     eyebrow: "Our product line",
     text: "Our product line consists of the following scrap, surplus and used materials. We buy and sell in bulk and in containers, locally and internationally.",
   },
@@ -63,10 +63,10 @@ const productsAr: typeof productsEn = {
   meta: {
     title: "منتجات خردة المعادن والمواد الفائضة في السعودية",
     description:
-      "منتجات ريانكو: خردة الألومنيوم والنحاس والنحاس الأصفر والنيكل والخردة الحديدية، والأنابيب والجسور والألواح وحديد التسليح والكابلات والمولدات والحاويات والكبائن المتنقلة في الجبيل والدمام.",
+      "منتجات ريانكو: خردة الألومنيوم والنحاس والنيكل والحديد، والأنابيب والجسور والألواح وحديد التسليح والكابلات والمولدات والحاويات في الجبيل والدمام.",
   },
   hero: {
-    title: "المنتجات",
+    title: "منتجات خردة المعادن",
     eyebrow: "منتجاتنا",
     text: "تتكون منتجاتنا من مواد الخردة والفائض والمواد المستعملة التالية. نشتري ونبيع بالجملة وبالحاويات، محليًا ودوليًا.",
   },
@@ -161,7 +161,7 @@ const nonFerrousAr: typeof nonFerrousEn = {
   meta: {
     title: "مشتري خردة المعادن غير الحديدية في السعودية",
     description:
-      "تشتري ريانكو وتبيع المعادن غير الحديدية في المملكة العربية السعودية: النحاس والألومنيوم والزوربا والنحاس الأصفر والبرونز والرصاص والزنك والقصدير والفولاذ المقاوم للصدأ والصلب السبائكي وصلب العدد.",
+      "تشتري ريانكو وتبيع المعادن غير الحديدية في السعودية: النحاس والألومنيوم والزوربا والنحاس الأصفر والبرونز والرصاص والزنك والقصدير والفولاذ المقاوم للصدأ.",
   },
   hero: {
     title: "المعادن غير الحديدية",
